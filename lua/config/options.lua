@@ -23,6 +23,7 @@ opt.modeline = false
 opt.modelines = 0
 
 -- appearance
+opt.guicursor = "a:block" -- block cursor in all modes
 opt.termguicolors = true -- 24-bit colors (needed by bufferline)
 opt.number = true
 opt.cursorline = true

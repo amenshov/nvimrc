@@ -11,6 +11,10 @@ return {
                 component_separators = { left = "|", right = "|" },
                 section_separators = { left = "", right = "" },
             },
+            sections = {
+                -- path relative to the directory nvim was started in (cwd)
+                lualine_c = { { "filename", path = 1 } },
+            },
         },
     },
 
